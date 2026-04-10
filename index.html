@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estudio Creativo | Innovación Digital</title>
+    <!-- Tailwind CSS para los estilos -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome para los íconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Configuración personalizada de colores para Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#4F46E5', // Indigo 600
+                        secondary: '#1E293B', // Slate 800
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Estilos base y animaciones suaves */
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 glass-effect border-b border-slate-200 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center cursor-pointer">
+                    <i class="fa-solid fa-code text-primary text-3xl mr-2"></i>
+                    <span class="font-bold text-2xl tracking-tight text-secondary">Creativ<span class="text-primary">Studio</span></span>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#inicio" class="text-slate-600 hover:text-primary font-medium transition-colors">Inicio</a>
+                    <a href="#servicios" class="text-slate-600 hover:text-primary font-medium transition-colors">Servicios</a>
+                    <a href="#nosotros" class="text-slate-600 hover:text-primary font-medium transition-colors">Nosotros</a>
+                    <a href="#contacto" class="bg-primary hover:bg-indigo-700 text-white px-6 py-2.5 rounded-full font-medium transition-colors shadow-lg shadow-indigo-200">Hablemos</a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-slate-600 hover:text-primary focus:outline-none p-2">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Panel -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 absolute w-full shadow-xl">
+            <div class="px-4 pt-2 pb-6 space-y-2">
+                <a href="#inicio" class="block px-3 py-3 text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-primary rounded-lg">Inicio</a>
+                <a href="#servicios" class="block px-3 py-3 text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-primary rounded-lg">Servicios</a>
+                <a href="#nosotros" class="block px-3 py-3 text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-primary rounded-lg">Nosotros</a>
+                <a href="#contacto" class="block px-3 py-3 text-base font-medium text-white bg-primary rounded-lg text-center mt-4">Hablemos</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="pt-32 pb-20 lg:pt-48 lg:pb-32 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto flex flex-col-reverse lg:flex-row items-center gap-12">
+        <div class="flex-1 text-center lg:text-left">
+            <div class="inline-flex items-center px-4 py-2 rounded-full bg-indigo-50 text-primary text-sm font-semibold mb-6">
+                <span class="relative flex h-3 w-3 mr-2">
+                  <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+                  <span class="relative inline-flex rounded-full h-3 w-3 bg-primary"></span>
+                </span>
+                Disponibles para nuevos proyectos
+            </div>
+            <h1 class="text-5xl lg:text-7xl font-extrabold text-secondary tracking-tight leading-tight mb-6">
+                Impulsa tu negocio al <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-purple-600">mundo digital</span>
+            </h1>
+            <p class="text-lg lg:text-xl text-slate-600 mb-8 max-w-2xl mx-auto lg:mx-0">
+                Diseñamos y desarrollamos páginas web modernas, rápidas y efectivas que te ayudarán a destacar y conseguir más clientes.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                <a href="#servicios" class="px-8 py-4 bg-secondary hover:bg-slate-900 text-white rounded-full font-semibold text-lg transition-all transform hover:scale-105 shadow-xl">
+                    Ver Servicios
+                </a>
+                <a href="#contacto" class="px-8 py-4 bg-white border-2 border-slate-200 hover:border-primary hover:text-primary text-slate-700 rounded-full font-semibold text-lg transition-all flex items-center justify-center gap-2">
+                    Contactar <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+        <div class="flex-1 relative">
+            <div class="absolute inset-0 bg-gradient-to-tr from-primary to-purple-400 rounded-3xl transform rotate-3 scale-105 opacity-20 blur-xl"></div>
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Trabajo en laptop" class="relative rounded-3xl shadow-2xl object-cover h-[400px] lg:h-[600px] w-full border border-white/50">
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="servicios" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-primary font-bold tracking-wide uppercase text-sm mb-2">Lo que hacemos</h2>
+                <h3 class="text-3xl md:text-4xl font-extrabold text-secondary mb-4">Soluciones a tu medida</h3>
+                <p class="text-slate-600 max-w-2xl mx-auto text-lg">Nos especializamos en crear herramientas digitales que realmente aportan valor a tu empresa.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-slate-50 rounded-2xl p-8 hover:shadow-xl transition-shadow duration-300 border border-slate-100 group">
+                    <div class="w-14 h-14 bg-indigo-100 rounded-xl flex items-center justify-center text-primary text-2xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-desktop"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-secondary mb-3">Diseño Web</h4>
+                    <p class="text-slate-600">Sitios web hermosos, intuitivos y diseñados para convertir visitantes en clientes. Optimizados para todos los dispositivos.</p>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="bg-slate-50 rounded-2xl p-8 hover:shadow-xl transition-shadow duration-300 border border-slate-100 group">
+                    <div class="w-14 h-14 bg-purple-100 rounded-xl flex items-center justify-center text-purple-600 text-2xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-mobile-screen-button"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-secondary mb-3">Apps Móviles</h4>
+                    <p class="text-slate-600">Lleva tu negocio al bolsillo de tus clientes con aplicaciones móviles rápidas y funcionales para iOS y Android.</p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-slate-50 rounded-2xl p-8 hover:shadow-xl transition-shadow duration-300 border border-slate-100 group">
+                    <div class="w-14 h-14 bg-emerald-100 rounded-xl flex items-center justify-center text-emerald-600 text-2xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-secondary mb-3">SEO & Marketing</h4>
+                    <p class="text-slate-600">Posicionamos tu marca en los primeros resultados de Google para que te encuentren quienes te están buscando.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats/About Section -->
+    <section id="nosotros" class="py-20 bg-secondary text-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <svg class="h-full w-full" viewBox="0 0 100 100" preserveAspectRatio="none">
+                <path d="M0,0 L100,100 L100,0 Z" fill="currentColor"></path>
+            </svg>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">Apasionados por la tecnología y el diseño</h2>
+                    <p class="text-slate-300 text-lg mb-8">
+                        Llevamos más de 5 años ayudando a empresas locales e internacionales a construir su presencia en internet. Creemos en el código limpio, el diseño centrado en el usuario y los resultados medibles.
+                    </p>
+                    <div class="grid grid-cols-2 gap-6">
+                        <div>
+                            <div class="text-4xl font-extrabold text-primary mb-2">+150</div>
+                            <div class="text-slate-400 font-medium">Proyectos Completados</div>
+                        </div>
+                        <div>
+                            <div class="text-4xl font-extrabold text-primary mb-2">99%</div>
+                            <div class="text-slate-400 font-medium">Clientes Satisfechos</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Equipo trabajando" class="rounded-2xl shadow-lg mt-8">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Reunión de equipo" class="rounded-2xl shadow-lg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="py-20 bg-slate-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-3xl shadow-xl overflow-hidden">
+                <div class="grid grid-cols-1 md:grid-cols-2">
+                    <!-- Contact Info -->
+                    <div class="bg-primary text-white p-10 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-3xl font-bold mb-4">Ponte en contacto</h3>
+                            <p class="text-indigo-100 mb-8">¿Tienes una idea en mente? Escríbenos y hagámosla realidad. Te responderemos en menos de 24 horas.</p>
+                            
+                            <div class="space-y-6">
+                                <div class="flex items-center">
+                                    <i class="fa-solid fa-location-dot text-xl w-8 text-indigo-300"></i>
+                                    <span>Av. Principal 123, Ciudad</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <i class="fa-solid fa-phone text-xl w-8 text-indigo-300"></i>
+                                    <span>+1 234 567 890</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <i class="fa-solid fa-envelope text-xl w-8 text-indigo-300"></i>
+                                    <span>hola@creativstudio.com</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-12 flex space-x-4">
+                            <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition-colors">
+                                <i class="fa-brands fa-twitter"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition-colors">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition-colors">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Contact Form -->
+                    <div class="p-10 relative">
+                        <!-- Custom Alert Message (Hidden by default) -->
+                        <div id="form-alert" class="hidden absolute top-0 left-0 w-full p-4 bg-green-100 text-green-800 text-center font-medium border-b border-green-200">
+                            ¡Mensaje enviado con éxito! Nos pondremos en contacto pronto.
+                        </div>
+
+                        <form id="contact-form" class="space-y-6 mt-4">
+                            <div>
+                                <label for="nombre" class="block text-sm font-medium text-slate-700 mb-2">Nombre completo</label>
+                                <input type="text" id="nombre" class="w-full px-4 py-3 rounded-lg border border-slate-200 focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all" placeholder="Juan Pérez" required>
+                            </div>
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-slate-700 mb-2">Correo electrónico</label>
+                                <input type="email" id="email" class="w-full px-4 py-3 rounded-lg border border-slate-200 focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all" placeholder="juan@ejemplo.com" required>
+                            </div>
+                            <div>
+                                <label for="mensaje" class="block text-sm font-medium text-slate-700 mb-2">Mensaje</label>
+                                <textarea id="mensaje" rows="4" class="w-full px-4 py-3 rounded-lg border border-slate-200 focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all resize-none" placeholder="Cuéntanos sobre tu proyecto..." required></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-secondary hover:bg-slate-900 text-white font-bold py-4 rounded-lg transition-colors shadow-lg">
+                                Enviar Mensaje
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-slate-200 py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center">
+            <div class="flex items-center mb-4 md:mb-0">
+                <i class="fa-solid fa-code text-primary text-xl mr-2"></i>
+                <span class="font-bold text-lg text-secondary">Creativ<span class="text-primary">Studio</span></span>
+            </div>
+            <p class="text-slate-500 text-sm">
+                &copy; 2026 CreativStudio. Todos los derechos reservados.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Scripts para interactividad básica -->
+    <script>
+        // Manejo del menú móvil
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        const menuIcon = btn.querySelector('i');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+            if (menu.classList.contains('hidden')) {
+                menuIcon.classList.remove('fa-xmark');
+                menuIcon.classList.add('fa-bars');
+            } else {
+                menuIcon.classList.remove('fa-bars');
+                menuIcon.classList.add('fa-xmark');
+            }
+        });
+
+        // Cerrar menú móvil al hacer clic en un enlace
+        const mobileLinks = menu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+                menuIcon.classList.remove('fa-xmark');
+                menuIcon.classList.add('fa-bars');
+            });
+        });
+
+        // Manejo del formulario (Simulación de envío)
+        const form = document.getElementById('contact-form');
+        const alertBox = document.getElementById('form-alert');
+
+        form.addEventListener('submit', (e) => {
+            e.preventDefault(); // Evitar que la página recargue
+            
+            // Mostrar mensaje de éxito
+            alertBox.classList.remove('hidden');
+            form.reset(); // Limpiar el formulario
+
+            // Ocultar mensaje después de 4 segundos
+            setTimeout(() => {
+                alertBox.classList.add('hidden');
+            }, 4000);
+        });
+    </script>
+</body>
+</html>
